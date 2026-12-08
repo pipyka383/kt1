@@ -1,0 +1,9 @@
+
+export default function HomePage() {
+    return (
+        <div>
+            <h1>Главная страница</h1>
+            <p>Добро пожаловать в практическую работу по маршрутизации Next.js.</p>
+        </div>
+    );
+}
